@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAIN Empire - Rafiki & Innocente Wedding Memories</title>
+    <meta name="description" content="Beautiful wedding portfolio showcasing the love story of Rafiki and Innocente">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="min-h-screen">
+        <nav class="navigation" id="nav">
+            <div class="container">
+                <div class="nav-content">
+                    <div class="nav-logo">
+                       
+                        <span class="nav-logo-text">RAIN Empire</span>
+                    </div>
+                    
+                    <div class="nav-links">
+                        <a href="#home" class="nav-link">Home</a>
+                        <a href="#video" class="nav-link">Video</a>
+                        <a href="#songs" class="nav-link">Songs</a>
+                        <a href="#murenge" class="nav-link">Murenge</a>
+                        <a href="#church" class="nav-link">Church</a>
+                        <a href="#reception" class="nav-link">Reception</a>
+                        <a href="#timeline" class="nav-link">Timeline</a>
+                        <a href="#testimonials" class="nav-link">Testimonials</a>
+                    </div>
+                    
+                    <button class="mobile-menu-button" onclick="toggleMobileMenu()">☰</button>
+                </div>
+                
+                <div class="mobile-menu" id="mobileMenu">
+                    <a href="#home" onclick="closeMobileMenu()">Home</a>
+                    <a href="#video" onclick="closeMobileMenu()">Video</a>
+                    <a href="#songs" onclick="closeMobileMenu()">Songs</a>
+                    <a href="#murenge" onclick="closeMobileMenu()">Murenge</a>
+                    <a href="#church" onclick="closeMobileMenu()">Church</a>
+                    <a href="#reception" onclick="closeMobileMenu()">Reception</a>
+                    <a href="#timeline" onclick="closeMobileMenu()">Timeline</a>
+                    <a href="#testimonials" onclick="closeMobileMenu()">Testimonials</a>
+                </div>
+            </div>
+        </nav>
+
+        <main>
+            <section id="home" class="hero">
+                <div style="position: absolute; inset: 0; background-image: url('https://i.imgur.com/gK9q08H.jpg'); background-size: cover; background-position: center;">
+                    <div style="position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(0,0,0,0.3), transparent, rgba(0,0,0,0.5));"></div>
+                </div>
+                
+                <div class="hero-content">
+                    <h1 class="hero-title">Rafiki & Innocente</h1>
+                    <div style="margin-bottom: 3rem;">
+                        <p class="hero-subtitle">Our Wedding Journey</p>
+                        <div style="width: 10rem; height: 2px; background: linear-gradient(to right, transparent, #c8a882, transparent); margin: 1rem auto;"></div>
+                    </div>
+                    
+                    <div style="margin-bottom: 2rem;">
+                        <p class="hero-description">Three beautiful ceremonies, one incredible love story</p>
+                        <div style="display: flex; flex-direction: column; gap: 1.5rem; justify-content: center; align-items: center; margin-top: 2rem;">
+                            <a href="#timeline" class="hero-button">View Our Story</a>
+                            <a href="#reception" style="display: inline-block; background: white; color: #2d1b1b; padding: 0.75rem 2rem; border-radius: 50px; text-decoration: none; font-weight: 500; border: 2px solid #c8a882; transition: all 0.3s ease;">See Reception</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="video" class="section">
+                <div class="container">
+                    <div style="text-align: center; margin-bottom: 5rem;">
+                        <h2 class="section-title">Wedding Video</h2>
+                        <p class="section-subtitle">Relive the magic of our special day in this beautiful highlight film.</p>
+                    </div>
+                    
+                    <div class="video-container">
+                        <iframe src="Element EleéeH - FOU DE TOi Feat Ross Kana_ Bruce Melodie (Official Video)(720P_HD).mp4" title="Wedding Video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </section>
+
+            <section id="songs" class="section section-alt">
+                <div class="container">
+                    <div style="text-align: center; margin-bottom: 5rem;">
+                        <h2 class="section-title">Love Songs</h2>
+                        <p class="section-subtitle">A playlist of songs that mean the world to us.</p>
+                    </div>
+                    
+                    <div class="songs-grid">
+                        <div class="song-card">
+                            <h3 class="song-title">Perfect</h3>
+                            <p class="song-artist">Ed Sheeran</p>
+                            <p class="song-description">Our first dance song - it perfectly captures how we feel about each other.</p>
+                            <audio controls src="Ed Sheeran - Perfect (Official Music Video) - Ed Sheeran.mp3"></audio>
+                        </div>
+                        
+                        <div class="song-card">
+                            <h3 class="song-title">All of Me</h3>
+                            <p class="song-artist">John Legend</p>
+                            <p class="song-description">A beautiful song about loving someone completely, flaws and all.</p>
+                            <audio controls src="John Legend - All of Me (Official Video) - johnlegendVEVO.mp3"></audio>
+                        </div>
+                        
+                        <div class="song-card">
+                            <h3 class="song-title">Diamonds</h3>
+                            <p class="song-artist">Rihanna</p>
+                            <p class="song-description">About growing old together and loving each other through all seasons of life.</p>
+                            <audio controls src="Rihanna - Diamonds - LatinHype.mp3"></audio>
+                        </div>
+                        
+                        <div class="song-card">
+                            <h3 class="song-title">A Thousand Years</h3>
+                            <p class="song-artist">Christina Perri</p>
+                            <p class="song-description">The song that played during our processional - about waiting a lifetime for true love.</p>
+                            <audio controls src="Christina Perri - A Thousand Years [Official Music Video] - Christina Perri.mp3"></audio>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="murenge" class="section section-alt">
+                <div class="container">
+                    <div style="text-align: center; margin-bottom: 5rem;">
+                        <h2 class="section-title">Murenge</h2>
+                        <p class="section-subtitle">Our beautiful civil ceremony where we officially became one in the eyes of the law.</p>
+                    </div>
+                    
+                    <div class="gallery-grid" id="murenge-gallery">
+                        <div class="gallery-item visible" onclick="openLightbox('https://i.imgur.com/tCg945a.jpg')">
+                            <img src="ring.JPG" alt="Civil ceremony - Ring exchange" loading="lazy">
+                            <div class="gallery-overlay">
+                                <div class="gallery-icon">🔍</div>
+                            </div>
+                        </div>
+                        <div class="gallery-item visible" onclick="openLightbox('https://i.imgur.com/YgY7fXh.jpg')">
+                            <img src="mure.JPG" alt="Civil ceremony - Document signing" loading="lazy">
+                            <div class="gallery-overlay">
+                                <div class="gallery-icon">🔍</div>
+                            </div>
+                        </div>
+                        <div class="gallery-item" onclick="openLightbox('https://i.imgur.com/4hJ70lC.jpg')">
+                            <img src="muren.JPG" alt="Civil ceremony - Signing documents" loading="lazy">
+                            <div class="gallery-overlay">
+                                <div class="gallery-icon">🔍</div>
+                            </div>
+                        </div>
+                        <div class="gallery-item" onclick="openLightbox('https://i.imgur.com/HnUjW1n.jpg')">
+                            <img src="mureng.JPG" alt="Civil ceremony - The first look" loading="lazy">
+                            <div class="gallery-overlay">
+                                <div class="gallery-icon">🔍</div>
+                            </div>
+                        </div>
+                        <div class="gallery-item" onclick="openLightbox('https://i.imgur.com/FjYx84l.jpg')">
+                            <img src="murenge.JPG
+                            " alt="Civil ceremony - Newlyweds" loading="lazy">
+                            <div class="gallery-overlay">
+                                <div class="gallery-icon">🔍</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="show-more-button-container">
+                        <button class="show-more-button" onclick="showMoreImages('murenge-gallery')">See More Images</button>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="church" class="section">
+                <div class="container">
+                    <div style="text-align: center; margin-bottom: 5rem;">
+                        <h2 class="section-title">Church</h2>
+                        <p class="section-subtitle">Our sacred vow to each other in the presence of God, our family, and friends.</p>
+                    </div>
+                    <div class="gallery-grid" id="church-gallery">
+                        <div class="gallery-item visible" onclick="openLightbox('https://i.imgur.com/1Bw9q2A.jpg')">
+                            <img src="church1.jpg" alt="Church ceremony - Vows" loading="lazy">
+                            <div class="gallery-overlay">
+                                <div class="gallery-icon">🔍</div>
+                            </div>
+                        </div>
+                        <div class="gallery-item visible" onclick="openLightbox('https://i.imgur.com/D41jKjP.jpg')">
+                            <img src="church2.jpg" alt="Church ceremony - Walking down the aisle" loading="lazy">
+                            <div class="gallery-overlay">
+                                <div class="gallery-icon">🔍</div>
+                            </div>
+                        </div>
+                        <div class="gallery-item" onclick="openLightbox('https://i.imgur.com/5u9g46r.jpg')">
+                            <img src="church3.jpg" alt="Church ceremony - The kiss" loading="lazy">
+                            <div class="gallery-overlay">
+                                <div class="gallery-icon">🔍</div>
+                            </div>
+                        </div>
+                        <div class="gallery-item" onclick="openLightbox('https://i.imgur.com/V7YqR3g.jpg')">
+                            <img src="church4.jpg" alt="Church ceremony - Exchanging rings" loading="lazy">
+                            <div class="gallery-overlay">
+                                <div class="gallery-icon">🔍</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="show-more-button-container">
+                        <button class="show-more-button" onclick="showMoreImages('church-gallery')">See More Images</button>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="reception" class="section section-alt">
+                <div class="container">
+                    <div style="text-align: center; margin-bottom: 5rem;">
+                        <h2 class="section-title">Reception</h2>
+                        <p class="section-subtitle">A joyful celebration with our loved ones, filled with food, music, and dancing.</p>
+                    </div>
+                    <div class="gallery-grid" id="reception-gallery">
+                        <div class="gallery-item visible" onclick="openLightbox('https://i.imgur.com/c6Fj0sQ.jpg')">
+                            <img src="reception1.jpg" alt="Reception - First dance" loading="lazy">
+                            <div class="gallery-overlay">
+                                <div class="gallery-icon">🔍</div>
+                            </div>
+                        </div>
+                        <div class="gallery-item visible" onclick="openLightbox('https://i.imgur.com/Qk7hC7n.jpg')">
+                            <img src="reception2.jpg" alt="Reception - Cake cutting" loading="lazy">
+                            <div class="gallery-overlay">
+                                <div class="gallery-icon">🔍</div>
+                            </div>
+                        </div>
+                        <div class="gallery-item" onclick="openLightbox('https://i.imgur.com/89oVl1B.jpg')">
+                            <img src="reception3.jpg" alt="Reception - Toast" loading="lazy">
+                            <div class="gallery-overlay">
+                                <div class="gallery-icon">🔍</div>
+                            </div>
+                        </div>
+                        <div class="gallery-item" onclick="openLightbox('https://i.imgur.com/46VlSj5.jpg')">
+                            <img src="reception4.jpg" alt="Reception - Dinner setup" loading="lazy">
+                            <div class="gallery-overlay">
+                                <div class="gallery-icon">🔍</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="show-more-button-container">
+                        <button class="show-more-button" onclick="showMoreImages('reception-gallery')">See More Images</button>
+                    </div>
+                </div>
+            </section>
+
+            <section id="timeline" class="section">
+                <div class="container">
+                    <div style="text-align: center; margin-bottom: 5rem;">
+                        <h2 class="section-title">Our Love Story</h2>
+                        <p class="section-subtitle">From our first meeting to our wedding day, every moment has been a beautiful chapter in our love story.</p>
+                    </div>
+                    
+                    <div class="timeline">
+                        <div class="timeline-line"></div>
+                        
+                        <div class="timeline-item">
+                            <div class="timeline-dot">💕</div>
+                            <div class="timeline-content">
+                                <div class="timeline-date">January 2020</div>
+                                <h3 class="timeline-title">First Meeting</h3>
+                                <p class="timeline-description">We met at a coffee shop and instantly connected over our shared love of music and dreams.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="timeline-item">
+                            <div class="timeline-dot">🌹</div>
+                            <div class="timeline-content">
+                                <div class="timeline-date">June 2020</div>
+                                <h3 class="timeline-title">First Date</h3>
+                                <p class="timeline-description">Our first official date was a picnic in the park. We talked for hours and knew this was something special.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="timeline-item">
+                            <div class="timeline-dot">💍</div>
+                            <div class="timeline-content">
+                                <div class="timeline-date">july 2024</div>
+                                <h3 class="timeline-title">The Proposal</h3>
+                                <p class="timeline-description">Under the stars at our favorite spot, the question was asked and answered with tears of joy.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="timeline-item">
+                            <div class="timeline-dot">👰</div>
+                            <div class="timeline-content">
+                                <div class="timeline-date">13 july 2025</div>
+                                <h3 class="timeline-title">Our Wedding Day</h3>
+                                <p class="timeline-description">Three beautiful ceremonies celebrating our love with family and friends. The perfect beginning to our forever.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="testimonials" class="section section-alt">
+                <div class="container">
+                    <div style="text-align: center; margin-bottom: 5rem;">
+                        <h2 class="section-title">Words of Love</h2>
+                        <p class="section-subtitle">Heartfelt messages from our family and friends who shared in our special day.</p>
+                    </div>
+                    
+                    <div class="testimonials-grid">
+                        <div class="testimonial-card">
+                            <div class="testimonial-quote">"</div>
+                            <p class="testimonial-message">"Watching you two together is like watching a fairy tale come to life. Your love story gives us all hope and shows us what true love looks like."</p>
+                            <div class="testimonial-author">
+                                <h4 class="testimonial-name">Jo and Johnson</h4>
+                                <p class="testimonial-relationship">Abavumbyi</p>
+                            </div>
+                        </div>
+                        
+                        <div class="testimonial-card">
+                            <div class="testimonial-quote">"</div>
+                            <p class="testimonial-message">"From the moment I saw how you looked at my daughter, I knew she had found her soulmate. Thank you for making her so incredibly happy."</p>
+                            <div class="testimonial-author">
+                                <h4 class="testimonial-name">Mama Innocente</h4>
+                                <p class="testimonial-relationship">Mother of the Bride</p>
+                            </div>
+                        </div>
+                        
+                        <div class="testimonial-card">
+                            <div class="testimonial-quote">"</div>
+                            <p class="testimonial-message">"Being part of your wedding was an absolute honor. The love and joy that filled every moment was infectious."</p>
+                            <div class="testimonial-author">
+                                <h4 class="testimonial-name">Willy and Paccy</h4>
+                                <p class="testimonial-relationship">Wedding Party</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <h2 class="footer-title">Thank You</h2>
+                    <p class="footer-text">For being part of our special day and sharing in our joy. Our hearts are full of gratitude for all the love and support you've shown us.</p>
+                    
+                    <div class="footer-social">
+                        <a href="#">LI</a>
+                        <a href="#">IG</a>
+                        <a href="facebook.com">X</a>
+                    </div>
+                </div>
+                
+                <div class="footer-bottom">
+                    <p>© 2025 RAIN Empire. Made with ❤️ by MELAVAN TECH.All rights reserved.❤️ Son.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <div id="lightbox" class="lightbox" style="display: none;" onclick="closeLightbox()">
+        <div class="lightbox-content" onclick="event.stopPropagation()">
+            <img id="lightboxImage" src="" alt="" class="lightbox-image">
+            <button class="lightbox-close" onclick="closeLightbox()">✕</button>
+        </div>
+    </div>
+
+   <script src="script.js"></script>
+</body>
+</html>
